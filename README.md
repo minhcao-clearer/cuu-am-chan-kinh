@@ -27,16 +27,17 @@ GitHub là nơi cất bộ điều khiển trung tâm của bạn (giống Googl
 
 ✅ Xong khi: bạn thấy trang `my-ai-brain`, cạnh tên có chữ **Private**.
 
-### Bước 3 · Cấp quyền cho Claude vào repo
-> Không phải cài phần mềm gì lên máy. "App" ở đây là cách GitHub gọi một quyền truy cập — bạn chỉ đang cho phép Claude đọc và ghi vào repo của mình.
+### Bước 3 · Chia sẻ repo cho Claude
+Repo của bạn để Private nên Claude chưa nhìn thấy. Bước này giống **share một thư mục Google Drive** cho đồng nghiệp: bạn cho phép Claude mở repo, đọc và lưu vào đó. Không tải gì về máy, không cài gì.
 
 1. Mở link: <https://github.com/apps/claude/installations/select_target>
 2. Bấm vào **tên tài khoản của bạn**.
-3. Chọn **Only select repositories** → bấm **Select repositories** → chọn `my-ai-brain`.
-4. Bấm **Install** (hoặc **Save**).
+3. Ở mục **Repository access**, chọn **Only select repositories** → bấm **Select repositories** → chọn `my-ai-brain`.
+   (Chỉ share đúng repo này cho Claude, các repo khác không bị đụng tới.)
+4. Bấm **Save** (lần đầu có thể là **Install**).
 5. Nếu được chuyển về Claude và thấy nút **Finish connecting GitHub** → bấm vào. Không thấy thì bỏ qua.
 
-✅ Xong khi: không còn báo lỗi gì, trang đóng lại hoặc quay về Claude.
+✅ Xong khi: sang Bước 4, bấm nút **Repo** trong Claude Code là thấy `my-ai-brain` trong danh sách.
 
 ### Bước 4 · Mở Claude Code và chọn bộ điều khiển trung tâm
 1. Mở <https://claude.ai/code>

@@ -86,7 +86,7 @@ Claude Code là công cụ dân lập trình hay dùng, nên màn hình có vài
 | Menu nhỏ **Auto / Choose environment** giữa màn hình | Chọn nơi chạy, mặc định đã đúng | Kệ nó, cứ gõ vào ô chat |
 | Nút **Create PR** ở cột bên phải | Tính năng cho dân lập trình | **Đừng bấm.** Claude tự lưu lên `main` khi bạn duyệt |
 | Dòng "Hook re-prompted Claude" | Claude tự lưu nháp để không mất việc | Không cần làm gì |
-| Danh sách bên trái toàn tên "Bắt đầu" | Mỗi phiên lấy câu đầu tiên làm tên | Không sao. Muốn dễ tìm thì bấm `···` → đổi tên |
+| Danh sách bên trái toàn tên "Bắt đầu" | Mỗi phiên lấy câu đầu tiên làm tên | Không sao. Phiên nào cũng đọc cùng một bộ não |
 
 Thấy gì lạ khác: chụp màn hình, hỏi thẳng Claude "cái này là gì, có sao không?".
 

@@ -1,6 +1,6 @@
 # Profile — Tôi là ai
 
-> File này sẽ được điền tự động sau buổi phỏng vấn (prompts/01-phong-van.md). Bạn có thể sửa tay bất cứ lúc nào.
+> Claude sẽ tự điền file này khi bạn gõ "Bắt đầu" lần đầu. Bạn có thể sửa tay bất cứ lúc nào.
 
 ## Công việc
 - Vai trò:

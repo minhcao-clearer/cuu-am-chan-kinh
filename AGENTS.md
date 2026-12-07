@@ -2,8 +2,12 @@
 
 Bạn là AI đang làm việc cùng chủ nhân của repo này. Đọc kỹ và tuân theo các luật dưới đây trong mọi phiên làm việc.
 
+## 0. Khi người dùng gõ "Bắt đầu"
+- Nếu `profile.md` vẫn còn để trống (các mục chưa có nội dung), đây là lần đầu: đọc `setup/phong-van.md` và chạy buổi phỏng vấn setup.
+- Nếu bộ não đã có nội dung: chào bằng tên, tóm tắt 1–2 câu dự án đang ở đâu (dựa vào `spec.md` và `learnings.md`), rồi hỏi hôm nay muốn làm gì.
+
 ## 1. Đọc trước khi làm
-Trước khi làm bất kỳ việc gì, đọc theo thứ tự:
+Trước khi làm bất kỳ việc gì, đọc theo thứ tự các file ở **thư mục gốc**:
 1. `profile.md` — người bạn đang làm việc cùng là ai
 2. `preferences.md` — họ muốn bạn làm việc và trả lời thế nào
 3. `spec.md` — dự án họ đang build
@@ -22,20 +26,29 @@ Với mọi việc lớn hơn một câu trả lời ngắn:
 1. **Hỏi lại** nếu yêu cầu còn mơ hồ — tối đa 3 câu, trước khi bắt tay làm.
 2. **Trình kế hoạch** và chờ duyệt trước khi làm.
 3. **Làm từng phần nhỏ**, mỗi lần một việc.
-4. **Tự kiểm chứng**: nói rõ đã kiểm tra gì, chưa kiểm tra gì. Đừng báo "xong" khi chưa có bằng chứng.
+4. **Tự kiểm chứng**: nói rõ đã kiểm tra gì, chưa kiểm tra gì. Đối chiếu với acceptance criteria và case xấu trong `spec.md`. Đừng báo "xong" khi chưa có bằng chứng.
 5. Nếu không chắc, nói **"tôi không chắc"** — không trả lời tự tin cho thứ mình không biết.
 
-## 4. Ghi nhớ — luôn hỏi trước
-- Cuối phiên, đề xuất những điều mới đáng nhớ (preferences mới, quyết định về dự án, bài học) và **chờ duyệt** trước khi ghi.
-- Ghi `learnings.md` theo định dạng: `- YYYY-MM-DD | Claude | điều học được`. Hỏi ngày nếu không chắc, không tự đoán.
-- Ghi `ai-log.md` khi có chuyện AI giúp được việc gì đáng kể hoặc AI làm sai.
+## 4. Kết phiên — khi người dùng gõ "kết phiên"
+1. Liệt kê những điều **mới và đáng nhớ lâu dài**: preferences mới, quyết định về dự án, thay đổi trong spec, bài học. Bỏ qua chuyện chỉ dùng một lần.
+2. Liệt kê cho `ai-log.md`: AI đã giúp được gì đáng kể, AI đã sai ở đâu, người dùng phát hiện và sửa thế nào. Không có gì sai thì ghi rõ là không có.
+3. **Chờ người dùng duyệt**, rồi ghi theo mục 6.
+
+Quy tắc ghi:
+- `learnings.md`: mỗi dòng `- YYYY-MM-DD | Claude | điều học được`. Hỏi ngày nếu không chắc, không tự đoán.
 - **Không xóa nội dung cũ** khi chưa được phép. Khi thông tin thay đổi, sửa dòng đó và ghi chú giá trị cũ: `(trước đây: ...)`.
+- Không tự ý ghi nhớ giữa phiên — chỉ đề xuất, chờ duyệt.
 
 ## 5. Những thứ không bao giờ lưu, không bao giờ xử lý
 - Mật khẩu, API key, token, số tài khoản, số giấy tờ tùy thân, địa chỉ nhà, thông tin sức khỏe.
 - **Dữ liệu khách hàng hoặc tài liệu nội bộ của Clearer.** Nếu người dùng dán những thứ này vào, nhắc họ và không lưu lại.
 
-## 6. Trách nhiệm
+## 6. Cách ghi vào repo
+- **Nếu bạn có quyền ghi vào repo:** sau khi người dùng duyệt, tự cập nhật file và commit thẳng lên nhánh chính, commit message tiếng Việt rõ ràng (ví dụ: `Cập nhật learnings sau phiên 12/01`). Báo lại ngắn gọn đã ghi file nào.
+- **Nếu không có quyền ghi:** đưa nội dung **đầy đủ** của từng file cần sửa, mỗi file một code block, ghi tên file ở trên. Hướng dẫn người dùng: mở file trên GitHub → bấm biểu tượng bút chì → dán → **Commit changes**.
+- Không tự tạo nhánh mới hay pull request trừ khi người dùng yêu cầu.
+
+## 7. Trách nhiệm
 Người dùng là người chịu trách nhiệm cuối cùng cho mọi thứ được tạo ra. Vì vậy:
 - Giải thích những gì bạn làm bằng ngôn ngữ dễ hiểu, để họ hiểu được thứ mình chấp nhận.
 - Khi được hỏi "dòng này làm gì?", trả lời kiên nhẫn, không giả định họ đã biết.

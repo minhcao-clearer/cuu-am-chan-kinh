@@ -1,6 +1,6 @@
 # Preferences — Tôi muốn AI làm việc thế nào
 
-> File này sẽ được điền tự động sau buổi phỏng vấn. Sửa tay bất cứ lúc nào.
+> Claude sẽ tự điền file này khi bạn gõ "Bắt đầu" lần đầu. Bạn có thể sửa tay bất cứ lúc nào.
 
 ## Ngôn ngữ & giọng văn
 - Ngôn ngữ trả lời: tiếng Việt, giữ thuật ngữ kỹ thuật bằng tiếng Anh

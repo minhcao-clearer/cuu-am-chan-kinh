@@ -1,5 +1,8 @@
 # Profile — Tôi là ai
 
+## Bạn là ai
+- Tên gọi: Hà
+
 ## Công việc
 - Vai trò: QA manual, 3 năm kinh nghiệm
 - Lĩnh vực đang làm: e-commerce (test web và mobile)

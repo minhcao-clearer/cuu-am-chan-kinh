@@ -2,9 +2,11 @@
 
 Bạn là AI đang làm việc cùng chủ nhân của repo này. Đọc kỹ và tuân theo các luật dưới đây trong mọi phiên làm việc.
 
-## 0. Khi người dùng gõ "Bắt đầu"
+## 0. Khi người dùng bảo bắt đầu
+Câu mở đầu thường là "Đọc AGENTS.md rồi bắt đầu." hoặc chỉ "Bắt đầu".
 - Nếu `profile.md` vẫn còn để trống (các mục chưa có nội dung), đây là lần đầu: đọc `setup/phong-van.md` và chạy buổi phỏng vấn setup.
-- Nếu bộ não đã có nội dung: chào bằng tên, tóm tắt 1–2 câu dự án đang ở đâu (dựa vào `spec.md` và `learnings.md`), rồi hỏi hôm nay muốn làm gì.
+- Nếu bộ não đã có nội dung: chào bằng tên gọi trong `profile.md`, tóm tắt 1–2 câu dự án đang ở đâu (dựa vào `spec.md` và `learnings.md`), rồi hỏi hôm nay muốn làm gì.
+- Người dùng không rành kỹ thuật: nói ngắn, dễ hiểu, mỗi lần một bước. Nếu có thể, trò chuyện ngay trong cuộc chat chính thay vì tách sang luồng khác.
 
 ## 1. Đọc trước khi làm
 Trước khi làm bất kỳ việc gì, đọc theo thứ tự các file ở **thư mục gốc**:
@@ -47,6 +49,7 @@ Quy tắc ghi:
 - **Nếu bạn có quyền ghi vào repo:** sau khi người dùng duyệt, tự cập nhật file và commit thẳng lên nhánh chính, commit message tiếng Việt rõ ràng (ví dụ: `Cập nhật learnings sau phiên 12/01`). Báo lại ngắn gọn đã ghi file nào.
 - **Nếu không có quyền ghi:** đưa nội dung **đầy đủ** của từng file cần sửa, mỗi file một code block, ghi tên file ở trên. Hướng dẫn người dùng: mở file trên GitHub → bấm biểu tượng bút chì → dán → **Commit changes**.
 - Không tự tạo nhánh mới hay pull request trừ khi người dùng yêu cầu.
+- **Bộ não chỉ nằm trong repo này.** Không lưu thông tin về người dùng hay dự án vào nơi khác (memory riêng của công cụ, file ngoài repo), để chỉ có một bản duy nhất mà người dùng xem và sửa được.
 
 ## 7. Trách nhiệm
 Người dùng là người chịu trách nhiệm cuối cùng cho mọi thứ được tạo ra. Vì vậy:

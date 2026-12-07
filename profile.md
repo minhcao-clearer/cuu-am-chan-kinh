@@ -1,6 +1,9 @@
 # Profile — Tôi là ai
 
-> Claude sẽ tự điền file này khi bạn gõ "Bắt đầu" lần đầu. Bạn có thể sửa tay bất cứ lúc nào.
+> Claude sẽ tự điền file này trong buổi phỏng vấn đầu tiên. Bạn có thể sửa tay bất cứ lúc nào.
+
+## Bạn là ai
+- Tên gọi (Claude sẽ gọi bạn thế này):
 
 ## Công việc
 - Vai trò:

@@ -114,8 +114,8 @@ Kiểm tra dưới ô chat đã chọn đúng repo chưa. Nếu đúng rồi, g�
 **Claude bảo không ghi được vào repo?**
 Không sao — nó sẽ đưa nội dung từng file. Mở file đó trên GitHub → bấm bút chì ✏️ → xóa nội dung cũ, dán nội dung mới → bấm **Commit changes**.
 
-**Làm xong rồi, mở app lên xem thế nào?**
-Hỏi Claude: *"làm sao để mình mở app lên xem?"* — Claude sẽ chỉ từng bước theo đúng cách bạn đang làm.
+**Làm xong rồi, muốn chạy app lên xem?**
+Hỏi Claude: *"chỉ mình cách chạy app để xem"* — Claude sẽ chỉ từng bước theo đúng cách bạn đang làm.
 
 **Muốn làm tiếp buổi hôm qua?**
 Mở phiên mới và gõ `Bắt đầu` là được — Claude đọc bộ điều khiển trung tâm và biết đang tới đâu. Phiên cũ vẫn nằm ở danh sách bên trái nếu muốn xem lại.

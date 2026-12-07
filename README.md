@@ -27,6 +27,10 @@ Trong Project, gõ: **`Bắt đầu`**
 
 Claude sẽ tự phỏng vấn bạn khoảng 15 phút rồi tự điền bộ não. Xong là dùng được. 🎉
 
+### Tùy chọn · Mời anh Minh vào xem để hỗ trợ
+Nếu muốn anh Minh xem bộ não và tiến độ để hỗ trợ bạn: trong repo của bạn → **Settings** → **Collaborators** → **Add people** → gõ `minhcao-clearer` → mời.
+Không bắt buộc — bộ não có thông tin cá nhân, bạn tự quyết. Không mời thì vẫn có thể share màn hình trong buổi tư vấn.
+
 ---
 
 ## Dùng hằng ngày

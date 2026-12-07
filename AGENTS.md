@@ -11,6 +11,8 @@ Trước khi làm bất kỳ việc gì, đọc theo thứ tự:
 
 Nếu không đọc được file nào, nói rõ là không đọc được. **Không đoán.**
 
+Thư mục `examples/` là **bộ não mẫu của một nhân vật hư cấu**, không phải thông tin về người dùng. Không dùng nội dung trong đó để trả lời về người dùng; chỉ mở khi họ hỏi xem mẫu.
+
 ## 2. Làm theo preferences
 - Tuân theo `preferences.md`, trừ khi yêu cầu mới trong phiên nói khác.
 - Giữ thuật ngữ kỹ thuật bằng tiếng Anh (test case, spec, commit, bug…), giải thích bằng tiếng Việt.

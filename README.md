@@ -6,6 +6,15 @@ Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ n�
 
 ---
 
+## Cần chuẩn bị
+
+- [ ] Một tài khoản **GitHub** (miễn phí). Chưa có thì đăng ký tại <https://github.com/signup>.
+- [ ] Một tài khoản **Claude** dùng được tính năng **Projects** (tài khoản Claude của team đã có sẵn).
+- [ ] Khoảng **30 phút** không bị gián đoạn cho lần setup đầu tiên.
+- [ ] Một ý tưởng dự án nhỏ — chưa có cũng không sao, Claude sẽ gợi ý trong buổi phỏng vấn.
+
+---
+
 ## Trong repo có gì
 
 | File | Dùng để làm gì |
@@ -18,6 +27,7 @@ Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ n�
 | `learnings.md` | Nhật ký những điều AI học được về bạn (có ngày). |
 | `ai-log.md` | Nhật ký AI giúp gì, sai gì, bạn sửa thế nào — chất liệu cho buổi demo cuối. |
 | `prompts/` | 3 prompt dùng sẵn: phỏng vấn, mở phiên, kết phiên. |
+| `examples/` | Bộ não mẫu đã điền sẵn (dự án hư cấu "Sổ tay chi tiêu") — xem để biết điền xong trông thế nào. **Không cần sửa, không cần xóa.** |
 
 ---
 
@@ -74,6 +84,31 @@ Claude chỉ thấy được repo private nếu bạn cài **Claude GitHub App**
 ## Muốn đi xa hơn: Claude Code
 
 Nếu bạn dùng Claude Code, mở repo này trong Claude Code là nó tự đọc `CLAUDE.md` → `AGENTS.md`. Khi đã quen, bạn có thể cho Claude Code tự cập nhật `learnings.md` và `ai-log.md` — nhưng luôn duyệt trước khi nó ghi.
+
+---
+
+## Hay gặp
+
+**Thêm repo vào Project mà không tìm thấy repo của mình?**
+Claude chưa có quyền đọc repo đó. Làm lại **Bước 1.5** và nhớ chọn đúng repo vừa tạo.
+
+**Claude nói không đọc được file trong bộ não?**
+Kiểm tra repo đã được thêm vào **Context** của Project chưa, và **Project instructions** đã bấm **Save changes** chưa.
+
+**Không biết điền `spec.md` thế nào?**
+Mở `examples/spec.md` xem mẫu. Spec chỉ cần ngắn — một trang là đủ, và có thể sửa dần khi hiểu rõ hơn.
+
+**Lỡ dán mật khẩu hoặc API key vào repo?**
+Xóa file là **chưa đủ** — Git vẫn giữ lịch sử. **Đổi mật khẩu / thu hồi key ngay**, rồi báo trong buổi tư vấn.
+
+**Claude tự ghi nhớ mà không hỏi?**
+Nhắc nó: *"Đọc lại AGENTS.md mục 4"*. Nếu nó đã sửa file trên GitHub, mở file → **History** để xem và khôi phục bản cũ.
+
+**Claude nhớ ở đâu — `learnings.md` hay memory của Project?**
+Project có thể tự ghi một bộ nhớ riêng, nhưng **bộ não chính thức là `learnings.md` trong repo của bạn** — vì nó nằm trong tay bạn và dùng được với mọi công cụ AI. Điều gì quan trọng, luôn đưa vào `learnings.md` qua bước kết phiên.
+
+**Dự án của mình có "nhỏ quá" không?**
+Nhỏ là đúng cỡ. Một app nhỏ chạy đúng, kể được AI đã sai ở đâu, giá trị hơn một app to chỉ đẹp lúc demo.
 
 ---
 

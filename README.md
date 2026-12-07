@@ -1,0 +1,72 @@
+# Cửu Âm Chân Kinh 🥋
+
+Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ não AI** dựng sẵn để agent đầu tiên của bạn hiểu bạn là ai, bạn muốn làm việc thế nào, và bạn đang build gì.
+
+> Đây là **sân chơi để thực hành**, không phải bài thi. Đề tài, công cụ, tốc độ — tất cả đều tự do.
+
+---
+
+## Trong repo có gì
+
+| File | Dùng để làm gì |
+|---|---|
+| `AGENTS.md` | Luật chung mà AI phải tuân theo khi làm việc với bạn. **File quan trọng nhất.** |
+| `CLAUDE.md` | Trỏ sang `AGENTS.md`, để Claude Code chắc chắn đọc luật. Không cần sửa. |
+| `profile.md` | Bạn là ai. |
+| `preferences.md` | Bạn muốn AI làm việc và trả lời thế nào. |
+| `spec.md` | Spec dự án cá nhân của bạn: vấn đề, người dùng, thế nào là xong. |
+| `learnings.md` | Nhật ký những điều AI học được về bạn (có ngày). |
+| `ai-log.md` | Nhật ký AI giúp gì, sai gì, bạn sửa thế nào — chất liệu cho buổi demo cuối. |
+| `prompts/` | 3 prompt dùng sẵn: phỏng vấn, mở phiên, kết phiên. |
+
+---
+
+## Setup (khoảng 30 phút)
+
+### Bước 1 · Tạo repo của riêng bạn
+1. Bấm nút xanh **Use this template** → **Create a new repository**.
+2. **Owner:** chọn tài khoản GitHub của chính bạn.
+3. **Repository name:** đặt tùy ý, ví dụ `my-ai-brain` hoặc tên dự án của bạn.
+4. **Visibility: bắt buộc chọn Private.** Repo này sẽ chứa thông tin về bạn.
+5. Bấm **Create repository**.
+
+### Bước 2 · Để Claude phỏng vấn bạn
+1. Mở [claude.ai](https://claude.ai), tạo một chat mới.
+2. Mở file `prompts/01-phong-van.md`, copy toàn bộ prompt, dán vào chat.
+3. Trả lời 3 vòng câu hỏi (khoảng 15 phút). Cứ trả lời tự nhiên, không cần hay.
+4. Cuối buổi, Claude đưa bạn nội dung cho `profile.md`, `preferences.md`, `spec.md` và `learnings.md`.
+5. Trên GitHub, mở từng file trong repo của bạn → bấm biểu tượng bút chì ✏️ → dán nội dung mới → **Commit changes**.
+
+### Bước 3 · Tạo Claude Project nối với repo
+1. Trên claude.ai, tạo một **Project** mới, đặt tên theo dự án của bạn.
+2. Trong phần knowledge của Project, thêm repo GitHub của bạn (kết nối GitHub nếu được hỏi, và cấp quyền cho đúng repo này).
+3. Mở `prompts/02-project-instructions.md`, copy phần prompt, dán vào **Project instructions**.
+4. Mở một chat trong Project và hỏi thử: *"Bạn biết gì về tôi và dự án của tôi?"*. Nếu Claude trả lời đúng là bộ não đã chạy.
+
+---
+
+## Dùng hằng ngày
+
+- Mọi việc liên quan tới dự án: **mở chat trong Project**. Claude tự đọc bộ não, bạn không phải giới thiệu lại.
+- **Cuối mỗi buổi làm:** dán `prompts/03-ket-phien.md` vào chat. Claude tóm tắt điều mới học và chuyện AI đã giúp/sai, bạn duyệt, rồi cập nhật vào `learnings.md` và `ai-log.md` trên GitHub.
+- Nếu Claude chưa thấy nội dung mới bạn vừa sửa trên GitHub, cập nhật (sync) lại repo trong phần knowledge của Project.
+
+---
+
+## Luật an toàn (đọc kỹ)
+
+1. Repo của bạn **luôn để Private**.
+2. **Không bao giờ** đưa vào repo: mật khẩu, API key, token, số tài khoản, số giấy tờ, địa chỉ nhà, thông tin sức khỏe.
+3. **Không đưa dữ liệu khách hàng hay tài liệu nội bộ của Clearer** vào repo hoặc vào chat dự án cá nhân.
+4. Git **lưu lại lịch sử**, kể cả nội dung đã xóa. Nếu lỡ đưa mật khẩu lên, xóa file là chưa đủ — **phải đổi mật khẩu ngay**.
+5. Đọc lại và dọn bộ não mỗi tháng một lần.
+
+---
+
+## Muốn đi xa hơn: Claude Code
+
+Nếu bạn dùng Claude Code, mở repo này trong Claude Code là nó tự đọc `CLAUDE.md` → `AGENTS.md`. Khi đã quen, bạn có thể cho Claude Code tự cập nhật `learnings.md` và `ai-log.md` — nhưng luôn duyệt trước khi nó ghi.
+
+---
+
+Có vướng ở đâu, mang lên buổi tư vấn hằng tuần. Chúc luyện công vui 🥋

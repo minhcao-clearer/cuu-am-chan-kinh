@@ -1,6 +1,6 @@
 # Hướng dẫn phỏng vấn setup (dành cho AI)
 
-> File này dành cho AI đọc, người dùng không cần mở. AI chạy phỏng vấn này khi người dùng bảo bắt đầu (ví dụ "Đọc AGENTS.md rồi bắt đầu.") và bộ não còn trống.
+> File này dành cho AI đọc, người dùng không cần mở. AI chạy phỏng vấn này khi người dùng gõ "Bắt đầu" và bộ não còn trống.
 
 Mục tiêu: điền bộ não cho người dùng — `profile.md`, `preferences.md`, `spec.md`, `learnings.md` ở thư mục gốc. Phỏng vấn bằng tiếng Việt, giữ thuật ngữ kỹ thuật bằng tiếng Anh, giọng thân thiện như đồng nghiệp. Người dùng phần lớn không rành kỹ thuật: hỏi bằng lời thường, có ví dụ trả lời mẫu cho câu khó, không dùng từ chuyên môn khi không cần.
 
@@ -26,4 +26,4 @@ Mỗi lượt hỏi **tối đa 5 câu**, chờ trả lời rồi mới sang lư
 2. Hỏi ngày hôm nay (không tự đoán). Nói rõ: "Bạn gõ ngày và chữ Duyệt là mình ghi."
 3. Sau khi họ đồng ý, cập nhật 4 file theo đúng cấu trúc mục sẵn có trong từng file. `learnings.md` thêm dòng: `- YYYY-MM-DD | Claude | Hoàn thành phỏng vấn setup bộ não`.
 4. Ghi vào repo theo mục "Cách ghi vào repo" trong `AGENTS.md`.
-5. Kết thúc bằng 1–2 câu: bộ não đã sẵn sàng (bạn có thể mở `profile.md` trên GitHub để xem), nhắc 2 câu dùng hằng ngày là "Đọc AGENTS.md rồi bắt đầu." khi mở chat mới và "kết phiên" khi xong việc, và gợi ý bước đầu tiên cho dự án (thường là đọc lại `spec.md` cùng nhau rồi lên kế hoạch tuần 1).
+5. Kết thúc bằng 1–2 câu: bộ não đã sẵn sàng (bạn có thể mở `profile.md` trên GitHub để xem), nhắc 2 câu dùng hằng ngày: "Bắt đầu" khi mở phiên mới và "kết phiên" trước khi đóng, và gợi ý bước đầu tiên cho dự án (thường là đọc lại `spec.md` cùng nhau rồi lên kế hoạch tuần 1).

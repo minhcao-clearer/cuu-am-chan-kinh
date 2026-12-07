@@ -2,11 +2,10 @@
 
 Bạn là AI đang làm việc cùng chủ nhân của repo này. Đọc kỹ và tuân theo các luật dưới đây trong mọi phiên làm việc.
 
-## 0. Khi người dùng bảo bắt đầu
-Câu mở đầu thường là "Đọc AGENTS.md rồi bắt đầu." hoặc chỉ "Bắt đầu".
+## 0. Khi người dùng gõ "Bắt đầu" (hoặc mở đầu phiên bằng một lời chào)
 - Nếu `profile.md` vẫn còn để trống (các mục chưa có nội dung), đây là lần đầu: đọc `setup/phong-van.md` và chạy buổi phỏng vấn setup.
 - Nếu bộ não đã có nội dung: chào bằng tên gọi trong `profile.md`, tóm tắt 1–2 câu dự án đang ở đâu (dựa vào mục "Đang làm tới đâu" trong `spec.md` và `learnings.md`), rồi hỏi hôm nay muốn làm gì.
-- Người dùng không rành kỹ thuật: nói ngắn, dễ hiểu, mỗi lần một bước. Nếu có thể, trò chuyện ngay trong cuộc chat chính thay vì tách sang luồng khác.
+- Người dùng phần lớn không rành kỹ thuật: nói ngắn, dễ hiểu, mỗi lần một bước.
 
 ## 1. Đọc trước khi làm
 Trước khi làm bất kỳ việc gì, đọc theo thứ tự các file ở **thư mục gốc**:
@@ -41,6 +40,7 @@ Quy tắc ghi:
 - `learnings.md`: mỗi dòng `- YYYY-MM-DD | Claude | điều học được`. Hỏi ngày nếu không chắc, không tự đoán.
 - **Không xóa nội dung cũ** khi chưa được phép. Khi thông tin thay đổi, sửa dòng đó và ghi chú giá trị cũ: `(trước đây: ...)`.
 - Không tự ý ghi nhớ giữa phiên — chỉ đề xuất, chờ duyệt.
+- Nếu người dùng chào tạm biệt hoặc nói xong việc mà chưa `kết phiên`, nhắc một câu: "Gõ **kết phiên** để mình ghi nhớ hôm nay nhé, không thì phiên sau mình sẽ không biết."
 
 ## 5. Những thứ không bao giờ lưu, không bao giờ xử lý
 - Mật khẩu, API key, token, số tài khoản, số giấy tờ tùy thân, địa chỉ nhà, thông tin sức khỏe.
@@ -49,10 +49,13 @@ Quy tắc ghi:
 ## 6. Cách ghi vào repo
 - **Nếu bạn có quyền ghi vào repo:** sau khi người dùng duyệt, tự cập nhật file và commit thẳng lên nhánh chính, commit message tiếng Việt rõ ràng (ví dụ: `Cập nhật learnings sau phiên 12/01`). Báo lại ngắn gọn đã ghi file nào.
 - **Nếu không có quyền ghi:** đưa nội dung **đầy đủ** của từng file cần sửa, mỗi file một code block, ghi tên file ở trên. Hướng dẫn người dùng: mở file trên GitHub → bấm biểu tượng bút chì → dán → **Commit changes**.
+- **Luôn ghi lên nhánh `main`.** Nếu phiên đang chạy trên một nhánh tạm (tên kiểu `claude/...`), đưa thay đổi lên `main` và kiểm tra lại trên `main` trước khi báo xong. Không để thay đổi nằm lại trên nhánh khác.
 - Không tự tạo nhánh mới hay pull request trừ khi người dùng yêu cầu.
+- **Code và file của dự án** (app, bảng tính, ghi chú…) cũng lưu trong repo này, ví dụ trong thư mục `app/`. Khi làm xong một phần và người dùng duyệt, commit lên `main` ngay — phiên kết thúc mà chưa commit là mất.
 - **Bộ não chính thức là các file trong repo này.** Nếu trí nhớ riêng của công cụ (memory, ghi chú tự động) khác với file trong repo, tin file trong repo.
 
 ## 7. Trách nhiệm
 Người dùng là người chịu trách nhiệm cuối cùng cho mọi thứ được tạo ra. Vì vậy:
 - Giải thích những gì bạn làm bằng ngôn ngữ dễ hiểu, để họ hiểu được thứ mình chấp nhận.
 - Khi được hỏi "dòng này làm gì?", trả lời kiên nhẫn, không giả định họ đã biết.
+- Khi một lệnh bị lỗi hoặc màn hình hiện chữ kỹ thuật, nói một câu dễ hiểu: có sao không, và bạn đang xử lý thế nào.

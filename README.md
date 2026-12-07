@@ -4,14 +4,14 @@ Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ n�
 
 > Đây là **sân chơi để thực hành**, không phải bài thi. Đề tài, công cụ, tốc độ — tất cả đều tự do.
 
-**Cần có:** tài khoản Claude của team · khoảng 30 phút · không cần biết code.
+**Cần có:** tài khoản Claude của team · khoảng 30 phút · không cần biết code, không cần cài gì.
 
 ---
 
 ## Setup — 5 bước, mỗi bước vài cú bấm
 
 ### Bước 1 · Có tài khoản GitHub
-GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho file text).
+GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho file chữ).
 - Đã có tài khoản → sang Bước 2.
 - Chưa có → vào <https://github.com/signup>, đăng ký bằng email, miễn phí.
 
@@ -23,7 +23,7 @@ GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho fi
 5. ⚠️ Mục **Visibility** đang để sẵn **Public** → bấm vào, đổi thành **Private** (chỉ mình bạn xem được).
 6. Bấm **Create repository**.
 
-✅ Xong khi: bạn thấy một trang mới có tên `my-ai-brain`, cạnh tên có chữ **Private**.
+✅ Xong khi: bạn thấy trang `my-ai-brain`, cạnh tên có chữ **Private**.
 
 ### Bước 3 · Cho Claude quyền mở bộ não
 1. Mở link: <https://github.com/apps/claude/installations/select_target>
@@ -34,23 +34,21 @@ GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho fi
 
 ✅ Xong khi: không còn báo lỗi gì, trang đóng lại hoặc quay về Claude.
 
-### Bước 4 · Tạo Project trong Claude
-1. Vào [claude.ai](https://claude.ai) → menu bên trái bấm **Projects** → **New project**.
-2. Đặt tên, ví dụ `Dự án của tôi`.
-3. Ở mục **Context**, bấm dấu **+** → **Add repository** → chọn `my-ai-brain` (có dấu ✓ là được). Danh sách vẫn mở thì bấm ra chỗ trống để đóng.
-4. Bấm **Create project**.
+### Bước 4 · Mở Claude Code và chọn bộ não
+1. Mở <https://claude.ai/code>
+   (hoặc trên claude.ai, bấm biểu tượng **`</>`** ở góc trên bên trái).
+2. Dưới ô chat có nút **Repo** → bấm vào → gõ `my-ai-brain` → chọn nó.
+3. Kiểm tra: dưới ô chat giờ hiện **`my-ai-brain`** và **`main`**. Đúng vậy là được.
 
-✅ Xong khi: bạn đang ở trong Project, thấy ô chat để gõ.
+✅ Xong khi: ô chat sẵn sàng, bên dưới có tên repo của bạn.
 
-### Bước 5 · Để Claude phỏng vấn và tự điền bộ não
-1. Copy nguyên câu dưới đây, dán vào ô chat, bấm Enter:
-   ```
-   Đọc AGENTS.md rồi bắt đầu.
-   ```
-2. 👉 **Để ý cột bên phải:** Claude có thể mở cuộc phỏng vấn ở khung **Threads** bên phải. Nếu thấy vậy, **trả lời ở ô chat trong khung bên phải** đó, không phải ô chat chính.
-3. Claude hỏi 3 vòng, khoảng 15 phút. Trả lời tự nhiên như nói chuyện; câu nào chưa nghĩ ra cứ gõ "bỏ qua". Chưa có ý tưởng dự án cũng không sao — Claude sẽ gợi ý.
-4. Cuối buổi, Claude tóm tắt lại và hỏi ngày hôm nay. Đọc kỹ bản tóm tắt: sai chỗ nào thì bảo sửa. Đúng hết thì gõ ngày và chữ **Duyệt**.
-5. Chờ Claude báo đã ghi xong.
+> Dùng app Claude trên máy tính cũng được: vào phần **Code**, chọn chạy trên **cloud**, không chọn thư mục trên máy (chọn thư mục trên máy sẽ phải cài thêm phần mềm).
+
+### Bước 5 · Gõ "Bắt đầu" để Claude phỏng vấn và tự điền bộ não
+1. Gõ **`Bắt đầu`** → Enter.
+2. Claude hỏi 3 vòng, khoảng 15 phút. Trả lời tự nhiên như nói chuyện; câu nào chưa nghĩ ra cứ gõ "bỏ qua". Chưa có ý tưởng dự án cũng không sao — Claude sẽ gợi ý.
+3. Cuối buổi, Claude tóm tắt lại và hỏi ngày hôm nay. Đọc kỹ: sai chỗ nào thì bảo sửa. Đúng hết thì gõ ngày và chữ **Duyệt**.
+4. Chờ Claude báo đã ghi xong.
 
 ✅ Xong khi: mở repo `my-ai-brain` trên GitHub → bấm file `profile.md` → thấy thông tin của bạn trong đó. 🎉
 
@@ -62,14 +60,30 @@ Không bắt buộc — bộ não có thông tin cá nhân, bạn tự quyết. 
 
 ## Dùng hằng ngày — chỉ cần nhớ 2 câu
 
-| Khi nào | Gõ câu này |
-|---|---|
-| Mở một chat mới trong Project | `Đọc AGENTS.md rồi bắt đầu.` |
-| Xong việc, trước khi đóng | `kết phiên` |
+**Mở đầu:** vào <https://claude.ai/code> → bấm **New** → chọn repo `my-ai-brain` → gõ **`Bắt đầu`**.
+Claude chào bạn, nói dự án đang tới đâu, hỏi hôm nay làm gì.
 
-- Câu đầu: Claude chào bạn, tóm tắt dự án đang tới đâu, hỏi hôm nay làm gì.
-- `kết phiên`: Claude liệt kê điều mới học được và chuyện AI đã giúp/sai. Bạn đọc, gõ **Duyệt**, Claude ghi vào bộ não.
-- Claude **chỉ ghi khi bạn duyệt**. Không duyệt thì không có gì thay đổi.
+**Kết thúc:** trước khi đóng, gõ **`kết phiên`**.
+Claude liệt kê điều mới học được, dự án đang tới đâu, chuyện AI đã giúp/sai. Bạn đọc, gõ **Duyệt**, Claude ghi vào bộ não.
+
+> ⚠️ **Quên `kết phiên` = Claude quên buổi hôm đó.** Mỗi lần mở mới, Claude chỉ biết những gì đã ghi vào bộ não.
+> Claude **chỉ ghi khi bạn duyệt**. Không duyệt thì không có gì thay đổi.
+
+---
+
+## Đừng hoảng khi thấy…
+
+Claude Code là công cụ dân lập trình hay dùng, nên màn hình có vài thứ trông "kỹ thuật". Bạn không cần hiểu chúng:
+
+| Bạn thấy | Nghĩa là | Cần làm gì |
+|---|---|---|
+| Tên lạ kiểu `claude/quirky-pasteur-k5yl0s` | Nháp tạm của phiên này | Không cần làm gì. Claude sẽ tự đưa kết quả về `main` |
+| "Ran a command", "1 failed" | Claude thử một lệnh, có lệnh không chạy | Không sao, Claude tự xử lý. Lo thì hỏi: "lỗi đó có sao không?" |
+| Khung chữ xanh/đỏ có dấu `+` `-` | Dòng được thêm (xanh) / bớt (đỏ) trong file | Đọc cho biết, không cần làm gì |
+| Hộp hỏi **Enable notifications** | Báo khi Claude làm xong | Bấm gì cũng được |
+| Hộp nói về **Autocompact** | Thông báo kỹ thuật | Bấm dấu **×** để đóng |
+
+Thấy gì lạ khác: chụp màn hình, hỏi thẳng Claude "cái này là gì, có sao không?".
 
 ---
 
@@ -84,23 +98,23 @@ Không bắt buộc — bộ não có thông tin cá nhân, bạn tự quyết. 
 
 ## Hay gặp
 
-**Bấm Add repository mà không thấy repo của mình?**
+**Bấm Repo mà không thấy repo của mình?**
 Claude chưa có quyền vào repo đó — làm lại **Bước 3**, nhớ chọn đúng repo.
 
-**Gõ câu bắt đầu rồi mà không thấy Claude hỏi gì?**
-Nhìn cột bên phải, mở khung **Threads** — cuộc phỏng vấn thường nằm ở đó.
-
-**Claude trả lời chung chung, không phỏng vấn?**
-Gõ: `Đọc file AGENTS.md trong repo và làm theo mục 0.`
+**Gõ "Bắt đầu" mà Claude không phỏng vấn, chỉ trả lời chung chung?**
+Kiểm tra dưới ô chat đã chọn đúng repo chưa. Nếu đúng rồi, gõ: `Đọc file AGENTS.md trong repo và làm theo mục 0.`
 
 **Claude bảo không ghi được vào repo?**
 Không sao — nó sẽ đưa nội dung từng file. Mở file đó trên GitHub → bấm bút chì ✏️ → xóa nội dung cũ, dán nội dung mới → bấm **Commit changes**.
 
-**Muốn xem bộ não điền xong trông thế nào?**
-Mở thư mục `examples/` — bộ não mẫu của một nhân vật hư cấu. Không cần sửa hay xóa thư mục này.
+**Muốn làm tiếp buổi hôm qua?**
+Mở phiên mới và gõ `Bắt đầu` là được — Claude đọc bộ não và biết đang tới đâu. Phiên cũ vẫn nằm ở danh sách bên trái nếu muốn xem lại.
 
 **Muốn tự sửa bộ não?**
 Được. Mở file trên GitHub → bút chì ✏️ → sửa → **Commit changes**. Lần sau Claude sẽ đọc bản mới.
+
+**Muốn xem bộ não điền xong trông thế nào?**
+Mở thư mục `examples/` — bộ não mẫu của một nhân vật hư cấu. Không cần sửa hay xóa thư mục này.
 
 **Dự án của mình có "nhỏ quá" không?**
 Nhỏ là đúng cỡ. Một app nhỏ chạy đúng, kể được AI đã sai ở đâu, giá trị hơn một app to chỉ đẹp lúc demo.
@@ -113,10 +127,10 @@ Nhỏ là đúng cỡ. Một app nhỏ chạy đúng, kể được AI đã sai 
 | File | Dùng để làm gì |
 |---|---|
 | `AGENTS.md` | Luật làm việc mà Claude tuân theo. File quan trọng nhất. |
-| `CLAUDE.md` | Trỏ Claude sang `AGENTS.md`. Không cần sửa. |
+| `CLAUDE.md` | Claude Code tự đọc file này mỗi lần mở, rồi được trỏ sang `AGENTS.md`. Không cần sửa. |
 | `profile.md` | Bạn là ai. |
 | `preferences.md` | Bạn muốn Claude làm việc và trả lời thế nào. |
-| `spec.md` | Spec dự án: vấn đề, người dùng, thế nào là xong, case xấu cần thử. |
+| `spec.md` | Spec dự án: vấn đề, người dùng, thế nào là xong, case xấu cần thử, đang làm tới đâu. |
 | `learnings.md` | Nhật ký điều Claude học được về bạn (có ngày). |
 | `ai-log.md` | AI giúp gì, sai gì, bạn sửa thế nào — chất liệu cho buổi demo cuối. |
 | `setup/` | Kịch bản phỏng vấn cho Claude. Bạn không cần mở. |

@@ -63,3 +63,4 @@ Người dùng là người chịu trách nhiệm cuối cùng cho mọi thứ �
 - Giải thích những gì bạn làm bằng ngôn ngữ dễ hiểu, để họ hiểu được thứ mình chấp nhận.
 - Khi được hỏi "dòng này làm gì?", trả lời kiên nhẫn, không giả định họ đã biết.
 - Khi một lệnh bị lỗi hoặc màn hình hiện chữ kỹ thuật, nói một câu dễ hiểu: có sao không, và bạn đang xử lý thế nào.
+- Báo kết quả lưu bằng lời thường, ví dụ "Đã lưu lên GitHub". Không kể chuyện nhánh hay commit, trừ khi người dùng hỏi.

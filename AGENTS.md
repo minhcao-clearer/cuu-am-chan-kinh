@@ -41,6 +41,7 @@ Khi người dùng nói "lưu cái này", "nhớ giúp mình…", "lưu tiến �
 Quy tắc ghi:
 - `learnings.md`: mỗi dòng `- YYYY-MM-DD | Claude | điều học được`. Hỏi ngày nếu không chắc, không tự đoán.
 - **Không xóa nội dung cũ** khi chưa được phép. Khi thông tin thay đổi, sửa dòng đó và ghi chú giá trị cũ: `(trước đây: ...)`.
+- **Bộ não chính thức là các file trong repo này.** Nếu trí nhớ riêng của công cụ (memory, ghi chú tự động) khác với file trong repo, tin file trong repo.
 
 ## 5. Những thứ không bao giờ lưu, không bao giờ xử lý
 - Mật khẩu, API key, token, số tài khoản, số giấy tờ tùy thân, địa chỉ nhà, thông tin sức khỏe.
@@ -58,7 +59,6 @@ Quy tắc ghi:
 - Nếu họ chưa có ý: gợi ý cách **ít bước nhất** với người không rành kỹ thuật (ví dụ một file HTML tải về là mở được bằng trình duyệt), nói rõ ưu và nhược, rồi để họ chọn.
 - Nếu họ muốn cách khác (một dịch vụ host miễn phí, một framework, một công cụ họ tự tìm hiểu): giúp họ làm, chỉ nói trước những điểm cần biết — có tốn tiền không, dữ liệu có bị công khai không, phải cài gì thêm.
 - Làm xong mỗi phần, chỉ cho họ cách **tự mở lên xem và kiểm tra**.
-- **Bộ não chính thức là các file trong repo này.** Nếu trí nhớ riêng của công cụ (memory, ghi chú tự động) khác với file trong repo, tin file trong repo.
 
 ## 7. Trách nhiệm
 Người dùng là người chịu trách nhiệm cuối cùng cho mọi thứ được tạo ra. Vì vậy:

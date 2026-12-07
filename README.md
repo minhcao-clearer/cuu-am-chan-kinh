@@ -37,7 +37,7 @@ GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho fi
 ### Bước 4 · Tạo Project trong Claude
 1. Vào [claude.ai](https://claude.ai) → menu bên trái bấm **Projects** → **New project**.
 2. Đặt tên, ví dụ `Dự án của tôi`.
-3. Ở mục **Context**, bấm dấu **+** → **Add repository** → chọn `my-ai-brain`.
+3. Ở mục **Context**, bấm dấu **+** → **Add repository** → chọn `my-ai-brain` (có dấu ✓ là được). Danh sách vẫn mở thì bấm ra chỗ trống để đóng.
 4. Bấm **Create project**.
 
 ✅ Xong khi: bạn đang ở trong Project, thấy ô chat để gõ.

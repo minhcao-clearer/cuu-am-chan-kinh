@@ -121,6 +121,9 @@ Mở phiên mới và gõ `Bắt đầu` là được — Claude đọc bộ nã
 **Muốn xem bộ não điền xong trông thế nào?**
 Mở thư mục `examples/` — bộ não mẫu của một nhân vật hư cấu. Không cần sửa hay xóa thư mục này.
 
+**Làm app bằng gì, chạy ở đâu?**
+Tùy bạn. Chạy ngay trên máy mình hay đưa lên mạng, dùng công cụ nào — bạn tự chọn, Claude sẽ giúp. Chưa biết chọn gì thì hỏi Claude: "cách nào đơn giản nhất cho mình?". Chỉ cần nhớ: đưa lên mạng thì kiểm tra xem dữ liệu có bị công khai không.
+
 **Dự án của mình có "nhỏ quá" không?**
 Nhỏ là đúng cỡ. Một app nhỏ chạy đúng, kể được AI đã sai ở đâu, giá trị hơn một app to chỉ đẹp lúc demo.
 

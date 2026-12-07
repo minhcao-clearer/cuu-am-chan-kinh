@@ -58,8 +58,8 @@ GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho fi
 
 ## Dùng hằng ngày
 
-**Mở đầu:** vào <https://claude.ai/code> → bấm **New** → gõ **`Bắt đầu`**.
-Claude chào bạn, nói dự án đang tới đâu, hỏi hôm nay làm gì. Muốn làm tiếp đúng cuộc trò chuyện hôm qua thì mở lại nó ở danh sách bên trái.
+**Mở đầu:** vào <https://claude.ai/code> → bấm **New** → nói luôn việc muốn làm. Claude tự đọc bộ não nên đã biết bạn và dự án.
+Chưa biết làm gì tiếp? Gõ **`Bắt đầu`** — Claude tóm tắt dự án đang tới đâu và gợi ý bước tiếp theo. Muốn làm tiếp đúng cuộc trò chuyện hôm qua thì mở lại nó ở danh sách bên trái.
 
 **Muốn Claude nhớ điều gì sang các lần sau:** cứ nói *"lưu cái này vào bộ não"*. Ví dụ:
 - *"lưu tiến độ"* — Claude ghi dự án đang tới bước nào, lần sau làm tiếp

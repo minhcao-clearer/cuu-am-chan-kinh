@@ -30,7 +30,7 @@ Nhập sai, bỏ trống, dữ liệu lạ, mất mạng… — những gì có 
 -
 
 ## Đang làm tới đâu
-> Claude cập nhật mục này mỗi lần `kết phiên`.
+> Claude cập nhật mục này khi bạn nói "lưu tiến độ".
 
 Kế hoạch hiện tại:
 - [ ]

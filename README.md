@@ -56,17 +56,18 @@ GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho fi
 
 ---
 
-## Dùng hằng ngày — chỉ cần nhớ 2 câu
+## Dùng hằng ngày
 
-**Mở đầu:** vào <https://claude.ai/code> → bấm **New** → chọn repo `my-ai-brain` → gõ **`Bắt đầu`**.
-Claude chào bạn, nói dự án đang tới đâu, hỏi hôm nay làm gì.
+**Mở đầu:** vào <https://claude.ai/code> → bấm **New** → gõ **`Bắt đầu`**.
+Claude chào bạn, nói dự án đang tới đâu, hỏi hôm nay làm gì. Muốn làm tiếp đúng cuộc trò chuyện hôm qua thì mở lại nó ở danh sách bên trái.
 
-**Kết thúc:** trước khi đóng, gõ **`kết phiên`**.
-Claude liệt kê điều mới học được, dự án đang tới đâu, chuyện AI đã giúp/sai. Bạn đọc, gõ **Duyệt**, Claude ghi vào bộ não.
+**Muốn Claude nhớ điều gì sang các lần sau:** cứ nói *"lưu cái này vào bộ não"*. Ví dụ:
+- *"lưu tiến độ"* — Claude ghi dự án đang tới bước nào, lần sau làm tiếp
+- *"lưu lại là mình thích trả lời ngắn"*
+- *"ghi vào ai-log: AI vừa quên chặn số âm, mình phát hiện khi test"*
 
-> ⚠️ **Quên `kết phiên` = Claude quên buổi hôm đó.** Mỗi lần mở mới, Claude chỉ biết những gì đã ghi vào bộ não.
-> Claude **chỉ ghi khi bạn duyệt**. Không duyệt thì không có gì thay đổi.
-> **Đọc trước khi gõ Duyệt.** Claude đôi khi ghi sai ý bạn (ví dụ ghi "bạn đã chọn X" trong khi bạn chưa chọn). Thấy sai thì bảo: "dòng này sai, sửa thành…". Đây cũng là luyện mắt QA với AI 😉
+> Claude **chỉ ghi khi bạn bảo**. Không bảo thì lần mở mới Claude sẽ không biết.
+> Sau khi Claude báo đã lưu, đọc lại xem có đúng ý không — Claude đôi khi ghi sai. Sai thì bảo: "sửa lại dòng vừa lưu thành…". Đây cũng là luyện mắt QA với AI 😉
 
 ---
 

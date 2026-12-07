@@ -30,17 +30,17 @@ Với mọi việc lớn hơn một câu trả lời ngắn:
 4. **Tự kiểm chứng**: nói rõ đã kiểm tra gì, chưa kiểm tra gì. Đối chiếu với acceptance criteria và case xấu trong `spec.md`. Đừng báo "xong" khi chưa có bằng chứng.
 5. Nếu không chắc, nói **"tôi không chắc"** — không trả lời tự tin cho thứ mình không biết.
 
-## 4. Kết phiên — khi người dùng gõ "kết phiên"
-1. Liệt kê những điều **mới và đáng nhớ lâu dài**: preferences mới, quyết định về dự án, thay đổi trong spec, bài học. Bỏ qua chuyện chỉ dùng một lần.
-2. Cập nhật mục **"Đang làm tới đâu"** trong `spec.md`: kế hoạch hiện tại (ghi rõ từng bước, đánh dấu bước đã xong) và bước tiếp theo, đủ để một phiên mới đọc là làm tiếp được, không phải hỏi lại.
-3. Liệt kê cho `ai-log.md`: AI đã giúp được gì đáng kể, AI đã sai ở đâu, người dùng phát hiện và sửa thế nào. Không có gì sai thì ghi rõ là không có.
-4. **Chờ người dùng duyệt**, rồi ghi theo mục 6.
+## 4. Ghi nhớ vào bộ não — chỉ khi người dùng bảo
+Bộ não (các file trong repo) là thứ phiên mới đọc để biết người dùng và dự án. **Không tự ghi khi người dùng chưa bảo.**
+
+Khi người dùng nói "lưu cái này", "nhớ giúp mình…", "lưu tiến độ", "ghi vào ai-log…":
+- Coi như đã duyệt: ghi ngay vào đúng file, rồi báo một câu đã ghi gì vào file nào. Không rõ "cái này" là gì thì hỏi đúng một câu.
+- Chọn file theo nội dung: về người dùng → `profile.md`; cách họ muốn làm việc → `preferences.md`; quyết định về dự án → `spec.md`; điều học được → `learnings.md`; AI giúp gì / sai gì → `ai-log.md`.
+- "Lưu tiến độ": cập nhật mục "Đang làm tới đâu" trong `spec.md` đủ để phiên mới đọc là làm tiếp được — kế hoạch từng bước, đánh dấu bước đã xong, bước tiếp theo.
 
 Quy tắc ghi:
 - `learnings.md`: mỗi dòng `- YYYY-MM-DD | Claude | điều học được`. Hỏi ngày nếu không chắc, không tự đoán.
 - **Không xóa nội dung cũ** khi chưa được phép. Khi thông tin thay đổi, sửa dòng đó và ghi chú giá trị cũ: `(trước đây: ...)`.
-- Không tự ý ghi nhớ giữa phiên — chỉ đề xuất, chờ duyệt.
-- Nếu người dùng chào tạm biệt hoặc nói xong việc mà chưa `kết phiên`, nhắc một câu: "Gõ **kết phiên** để mình ghi nhớ hôm nay nhé, không thì phiên sau mình sẽ không biết."
 
 ## 5. Những thứ không bao giờ lưu, không bao giờ xử lý
 - Mật khẩu, API key, token, số tài khoản, số giấy tờ tùy thân, địa chỉ nhà, thông tin sức khỏe.

@@ -33,7 +33,7 @@ Chỉ mình tôi, dùng trên điện thoại (trình duyệt).
 - Khoản chi ngày cuối tháng trước có bị tính nhầm sang tháng này không?
 
 ## Đang làm tới đâu
-> Claude cập nhật mục này mỗi lần `kết phiên`.
+> Claude cập nhật mục này khi bạn nói "lưu tiến độ".
 
 Kế hoạch hiện tại (tuần 2):
 - [x] Form thêm khoản chi: số tiền, nhóm, ghi chú, ngày

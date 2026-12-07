@@ -27,8 +27,8 @@ GitHub là nơi cất bộ điều khiển trung tâm của bạn (giống Googl
 
 ✅ Xong khi: bạn thấy trang `my-ai-brain`, cạnh tên có chữ **Private**.
 
-### Bước 3 · Cho phép Claude vào repo
-Repo để Private thì chỉ mình bạn thấy, Claude cũng chưa vào được. Bước này cấp quyền cho Claude **đọc và lưu** vào repo của bạn. Làm một lần là xong, không tải hay cài gì về máy.
+### Bước 3 · Cho phép Claude kết nối vào repo
+Repo để Private thì chỉ mình bạn thấy, Claude cũng chưa kết nối được. Bước này cho phép Claude **đọc và tương tác với repo, kể cả lưu thay đổi**. Làm một lần là xong, không tải hay cài gì về máy.
 
 1. Mở link: <https://github.com/apps/claude/installations/select_target>
 2. Bấm vào **tên tài khoản của bạn**.

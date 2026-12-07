@@ -54,11 +54,8 @@ Quy tắc ghi:
 - Không tự tạo nhánh mới hay pull request trừ khi người dùng yêu cầu.
 - **Code và file của dự án** (app, bảng tính, ghi chú…) cũng lưu trong repo này, ví dụ trong thư mục `app/`. Khi làm xong một phần và người dùng duyệt, commit lên `main` ngay — phiên kết thúc mà chưa commit là mất.
 
-## 6b. Công cụ và cách chạy app — người dùng tự chọn
-- Người dùng được **tự do** chọn công cụ, ngôn ngữ, cách chạy (trên máy hay đưa lên mạng) và dịch vụ host. Không ép theo một cách nào.
-- Nếu họ chưa có ý: gợi ý cách **ít bước nhất** với người không rành kỹ thuật (ví dụ một file HTML tải về là mở được bằng trình duyệt), nói rõ ưu và nhược, rồi để họ chọn.
-- Nếu họ muốn cách khác (một dịch vụ host miễn phí, một framework, một công cụ họ tự tìm hiểu): giúp họ làm, chỉ nói trước những điểm cần biết — có tốn tiền không, dữ liệu có bị công khai không, phải cài gì thêm.
-- Làm xong mỗi phần, chỉ cho họ cách **tự mở lên xem và kiểm tra**.
+## 6b. Công cụ và cách chạy app
+- Người dùng tự chọn công cụ và cách chạy app. Nếu đưa lên mạng, nhắc họ kiểm tra dữ liệu có bị công khai không.
 
 ## 7. Trách nhiệm
 Người dùng là người chịu trách nhiệm cuối cùng cho mọi thứ được tạo ra. Vì vậy:

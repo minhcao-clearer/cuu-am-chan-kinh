@@ -13,25 +13,28 @@ Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ đ
 ## Setup — 5 bước, mỗi bước vài cú bấm
 
 ### Bước 1 · Có tài khoản GitHub
-GitHub là nơi cất bộ điều khiển trung tâm của bạn (giống Google Drive, nhưng cho file chữ).
+GitHub là nơi cất bộ điều khiển trung tâm của bạn.
 - Đã có tài khoản → sang Bước 2.
-- Chưa có → vào <https://github.com/signup>, đăng ký bằng email, miễn phí.
+- Chưa có → vào <https://github.com/signup>, đăng ký bằng email.
 
 ### Bước 2 · Tạo bộ điều khiển trung tâm riêng của bạn
+Bộ điều khiển trung tâm nằm trong một **repo** (repository) — một thư mục trên GitHub chứa các file của bạn.
+
 1. Đăng nhập GitHub, quay lại đúng trang này.
 2. Bấm nút xanh **Use this template** (góc trên bên phải) → chọn **Create a new repository**.
 3. Ô **Owner**: bấm vào, chọn **tên tài khoản của bạn**.
 4. Ô **Repository name**: gõ một cái tên, ví dụ `my-ai-brain`.
-5. ⚠️ Mục **Visibility** đang để sẵn **Public** → bấm vào, đổi thành **Private** (chỉ mình bạn xem được).
-6. Bấm **Create repository**.
+5. ⚠️ Mục **Choose visibility** đang để sẵn **Public** → bấm vào, đổi thành **Private** (chỉ mình bạn xem được).
+6. Các ô khác (Description, Include all branches, Choose hash algorithm…) để nguyên.
+7. Bấm **Create repository**.
 
 ✅ Xong khi: bạn thấy trang `my-ai-brain`, cạnh tên có chữ **Private**.
 
 ### Bước 3 · Cho phép Claude kết nối vào repo
 Repo để Private thì chỉ mình bạn thấy, Claude cũng chưa kết nối được. Bước này cho phép Claude **đọc và tương tác với repo, kể cả lưu thay đổi**. Làm một lần là xong, không tải hay cài gì về máy.
 
-1. Mở link: <https://github.com/apps/claude/installations/select_target>
-2. Bấm vào **tên tài khoản của bạn**.
+1. Mở link: <https://github.com/apps/claude/installations/select_target> — trang hiện chữ **Install Claude** và một danh sách tài khoản.
+2. Bấm vào **tên tài khoản cá nhân của bạn**. ⚠️ **Không chọn tên công ty**, kể cả khi nó có trong danh sách.
 3. Ở mục **Repository access**, chọn **Only select repositories** → bấm **Select repositories** → chọn `my-ai-brain`.
    (Claude chỉ được vào đúng repo này, các repo khác không bị đụng tới.)
 4. Bấm **Save** (lần đầu có thể là **Install**).
@@ -88,7 +91,7 @@ Claude Code là công cụ dân lập trình hay dùng, nên màn hình có vài
 | Menu nhỏ **Auto / Choose environment** giữa màn hình | Chọn nơi chạy, mặc định đã đúng | Kệ nó, cứ gõ vào ô chat |
 | Nút **Create PR** ở cột bên phải | Tính năng cho dân lập trình | **Đừng bấm.** Claude tự lưu lên `main` khi bạn duyệt |
 | Dòng "Hook re-prompted Claude" | Claude tự lưu nháp để không mất việc | Không cần làm gì |
-| Danh sách bên trái toàn tên "Bắt đầu" | Mỗi phiên lấy câu đầu tiên làm tên | Không sao. Phiên nào cũng đọc cùng một bộ điều khiển trung tâm |
+| Bấm biểu tượng con mắt thấy app hiện ra, nhưng bấm nút không chạy | Đó chỉ là bản xem giao diện, không phải app thật đang chạy | Hỏi Claude cách để run app |
 
 Thấy gì lạ khác: chụp màn hình, hỏi thẳng Claude "cái này là gì, có sao không?".
 
@@ -116,9 +119,6 @@ Không sao — nó sẽ đưa nội dung từng file. Mở file đó trên GitHu
 
 **Làm xong rồi, muốn run app lên xem?**
 Hỏi Claude cách để run app: *"chỉ mình cách để run app"* — Claude sẽ chỉ từng bước theo đúng cách bạn đang làm.
-
-**Muốn làm tiếp buổi hôm qua?**
-Mở phiên mới và gõ `Bắt đầu` là được — Claude đọc bộ điều khiển trung tâm và biết đang tới đâu. Phiên cũ vẫn nằm ở danh sách bên trái nếu muốn xem lại.
 
 **Muốn tự sửa bộ điều khiển trung tâm?**
 Được. Mở file trên GitHub → bút chì ✏️ → sửa → **Commit changes**. Lần sau Claude sẽ đọc bản mới.

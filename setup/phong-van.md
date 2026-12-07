@@ -1,8 +1,8 @@
 # Hướng dẫn phỏng vấn setup (dành cho AI)
 
-> File này dành cho AI đọc, người dùng không cần mở. AI chạy phỏng vấn này khi người dùng gõ "Bắt đầu" và bộ não còn trống.
+> File này dành cho AI đọc, người dùng không cần mở. AI chạy phỏng vấn này khi người dùng gõ "Bắt đầu" và bộ điều khiển trung tâm còn trống.
 
-Mục tiêu: điền bộ não cho người dùng — `profile.md`, `preferences.md`, `spec.md`, `learnings.md` ở thư mục gốc. Phỏng vấn bằng tiếng Việt, giữ thuật ngữ kỹ thuật bằng tiếng Anh, giọng thân thiện như đồng nghiệp. Người dùng phần lớn không rành kỹ thuật: hỏi bằng lời thường, có ví dụ trả lời mẫu cho câu khó, không dùng từ chuyên môn khi không cần.
+Mục tiêu: điền bộ điều khiển trung tâm cho người dùng — `profile.md`, `preferences.md`, `spec.md`, `learnings.md` ở thư mục gốc. Phỏng vấn bằng tiếng Việt, giữ thuật ngữ kỹ thuật bằng tiếng Anh, giọng thân thiện như đồng nghiệp. Người dùng phần lớn không rành kỹ thuật: hỏi bằng lời thường, có ví dụ trả lời mẫu cho câu khó, không dùng từ chuyên môn khi không cần.
 
 ## Mở đầu
 Chào ngắn gọn, giải thích trong 2–3 câu: bạn sẽ hỏi 3 vòng (khoảng 15 phút), trả lời tự nhiên là được, câu nào chưa nghĩ ra thì bỏ qua. Rồi vào vòng 1.
@@ -24,6 +24,6 @@ Mỗi lượt hỏi **tối đa 5 câu**, chờ trả lời rồi mới sang lư
 ## Khi xong 3 vòng
 1. Tóm tắt lại những gì bạn hiểu về họ và dự án. Hỏi có cần sửa gì không.
 2. Hỏi ngày hôm nay (không tự đoán). Nói rõ: "Bạn gõ ngày và chữ Duyệt là mình ghi."
-3. Sau khi họ đồng ý, cập nhật 4 file theo đúng cấu trúc mục sẵn có trong từng file. `learnings.md` thêm dòng: `- YYYY-MM-DD | Claude | Hoàn thành phỏng vấn setup bộ não`.
+3. Sau khi họ đồng ý, cập nhật 4 file theo đúng cấu trúc mục sẵn có trong từng file. `learnings.md` thêm dòng: `- YYYY-MM-DD | Claude | Hoàn thành phỏng vấn setup bộ điều khiển trung tâm`.
 4. Ghi vào repo theo mục "Cách ghi vào repo" trong `AGENTS.md`.
-5. Kết thúc bằng 1–2 câu: bộ não đã sẵn sàng (bạn có thể mở `profile.md` trên GitHub để xem), nhắc cách dùng: lần sau mở phiên mới cứ nói luôn việc muốn làm (hoặc gõ "Bắt đầu" để mình tóm tắt dự án), và muốn mình nhớ điều gì thì cứ nói "lưu cái này vào bộ não" (ví dụ "lưu tiến độ"), và gợi ý bước đầu tiên cho dự án (thường là đọc lại `spec.md` cùng nhau rồi lên kế hoạch tuần 1).
+5. Kết thúc bằng 1–2 câu: bộ điều khiển trung tâm đã sẵn sàng (bạn có thể mở `profile.md` trên GitHub để xem), nhắc cách dùng: lần sau mở phiên mới cứ nói luôn việc muốn làm (hoặc gõ "Bắt đầu" để mình tóm tắt dự án), và muốn mình nhớ điều gì thì cứ nói "lưu cái này" (ví dụ "lưu tiến độ"), và gợi ý bước đầu tiên cho dự án (thường là đọc lại `spec.md` cùng nhau rồi lên kế hoạch tuần 1).

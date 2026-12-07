@@ -1,8 +1,8 @@
-# Bộ não mẫu
+# Bộ điều khiển trung tâm mẫu
 
-Đây là bộ não **đã điền sẵn** của một nhân vật hư cấu — Hà, QA manual — với dự án nhỏ "Sổ tay chi tiêu cá nhân".
+Đây là bộ điều khiển trung tâm **đã điền sẵn** của một nhân vật hư cấu — Hà, QA manual — với dự án nhỏ "Sổ tay chi tiêu cá nhân".
 
-Mở các file này để hình dung bộ não của bạn trông thế nào sau khi điền. Bạn **không cần sửa hay xóa** thư mục này; bộ não thật của bạn nằm ở các file ngoài thư mục gốc.
+Mở các file này để hình dung bộ điều khiển trung tâm của bạn trông thế nào sau khi điền. Bạn **không cần sửa hay xóa** thư mục này; bộ điều khiển trung tâm thật của bạn nằm ở các file ngoài thư mục gốc.
 
 | File mẫu | Xem để biết |
 |---|---|

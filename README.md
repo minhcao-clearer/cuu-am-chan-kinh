@@ -1,6 +1,6 @@
 # Cửu Âm Chân Kinh 🥋
 
-Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ não AI** dựng sẵn, để Claude hiểu bạn là ai, bạn muốn làm việc thế nào và bạn đang build gì — **không phải giới thiệu lại mỗi lần**.
+Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ điều khiển trung tâm** dựng sẵn cho AI, để Claude hiểu bạn là ai, bạn muốn làm việc thế nào và bạn đang build gì — **không phải giới thiệu lại mỗi lần**.
 
 > Đây là **sân chơi để thực hành**, không phải bài thi. Đề tài, công cụ, tốc độ — tất cả đều tự do.
 
@@ -13,11 +13,11 @@ Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ n�
 ## Setup — 5 bước, mỗi bước vài cú bấm
 
 ### Bước 1 · Có tài khoản GitHub
-GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho file chữ).
+GitHub là nơi cất bộ điều khiển trung tâm của bạn (giống Google Drive, nhưng cho file chữ).
 - Đã có tài khoản → sang Bước 2.
 - Chưa có → vào <https://github.com/signup>, đăng ký bằng email, miễn phí.
 
-### Bước 2 · Tạo bộ não riêng của bạn
+### Bước 2 · Tạo bộ điều khiển trung tâm riêng của bạn
 1. Đăng nhập GitHub, quay lại đúng trang này.
 2. Bấm nút xanh **Use this template** (góc trên bên phải) → chọn **Create a new repository**.
 3. Ô **Owner**: bấm vào, chọn **tên tài khoản của bạn**.
@@ -27,7 +27,9 @@ GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho fi
 
 ✅ Xong khi: bạn thấy trang `my-ai-brain`, cạnh tên có chữ **Private**.
 
-### Bước 3 · Cho Claude quyền mở bộ não
+### Bước 3 · Cấp quyền cho Claude vào repo
+> Không phải cài phần mềm gì lên máy. "App" ở đây là cách GitHub gọi một quyền truy cập — bạn chỉ đang cho phép Claude đọc và ghi vào repo của mình.
+
 1. Mở link: <https://github.com/apps/claude/installations/select_target>
 2. Bấm vào **tên tài khoản của bạn**.
 3. Chọn **Only select repositories** → bấm **Select repositories** → chọn `my-ai-brain`.
@@ -36,7 +38,7 @@ GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho fi
 
 ✅ Xong khi: không còn báo lỗi gì, trang đóng lại hoặc quay về Claude.
 
-### Bước 4 · Mở Claude Code và chọn bộ não
+### Bước 4 · Mở Claude Code và chọn bộ điều khiển trung tâm
 1. Mở <https://claude.ai/code>
    (hoặc trên claude.ai, bấm biểu tượng **`</>`** ở góc trên bên trái).
 2. Dưới ô chat có nút **Repo** → bấm vào → gõ `my-ai-brain` → chọn nó.
@@ -46,7 +48,7 @@ GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho fi
 
 > Dùng app Claude trên máy tính cũng được: vào phần **Code**, chọn chạy trên **cloud**, không chọn thư mục trên máy (chọn thư mục trên máy sẽ phải cài thêm phần mềm).
 
-### Bước 5 · Gõ "Bắt đầu" để Claude phỏng vấn và tự điền bộ não
+### Bước 5 · Gõ "Bắt đầu" để Claude phỏng vấn và tự điền bộ điều khiển trung tâm
 1. Gõ **`Bắt đầu`** → Enter.
 2. Claude hỏi 3 vòng, khoảng 15 phút. Trả lời tự nhiên như nói chuyện; câu nào chưa nghĩ ra cứ gõ "bỏ qua". Chưa có ý tưởng dự án cũng không sao — Claude sẽ gợi ý.
 3. Cuối buổi, Claude tóm tắt lại và hỏi ngày hôm nay. **Đọc kỹ từng dòng**: sai chỗ nào thì bảo sửa. Đúng hết thì gõ ngày và chữ **Duyệt**.
@@ -58,10 +60,10 @@ GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho fi
 
 ## Dùng hằng ngày
 
-**Mở đầu:** vào <https://claude.ai/code> → bấm **New** → nói luôn việc muốn làm. Claude tự đọc bộ não nên đã biết bạn và dự án.
+**Mở đầu:** vào <https://claude.ai/code> → bấm **New** → nói luôn việc muốn làm. Claude tự đọc bộ điều khiển trung tâm nên đã biết bạn và dự án.
 Chưa biết làm gì tiếp? Gõ **`Bắt đầu`** — Claude tóm tắt dự án đang tới đâu và gợi ý bước tiếp theo. Muốn làm tiếp đúng cuộc trò chuyện hôm qua thì mở lại nó ở danh sách bên trái.
 
-**Muốn Claude nhớ điều gì sang các lần sau:** cứ nói *"lưu cái này vào bộ não"*. Ví dụ:
+**Muốn Claude nhớ điều gì sang các lần sau:** cứ nói *"lưu cái này"*. Ví dụ:
 - *"lưu tiến độ"* — Claude ghi dự án đang tới bước nào, lần sau làm tiếp
 - *"lưu lại là mình thích trả lời ngắn"*
 - *"ghi vào ai-log: AI vừa quên chặn số âm, mình phát hiện khi test"*
@@ -85,7 +87,7 @@ Claude Code là công cụ dân lập trình hay dùng, nên màn hình có vài
 | Menu nhỏ **Auto / Choose environment** giữa màn hình | Chọn nơi chạy, mặc định đã đúng | Kệ nó, cứ gõ vào ô chat |
 | Nút **Create PR** ở cột bên phải | Tính năng cho dân lập trình | **Đừng bấm.** Claude tự lưu lên `main` khi bạn duyệt |
 | Dòng "Hook re-prompted Claude" | Claude tự lưu nháp để không mất việc | Không cần làm gì |
-| Danh sách bên trái toàn tên "Bắt đầu" | Mỗi phiên lấy câu đầu tiên làm tên | Không sao. Phiên nào cũng đọc cùng một bộ não |
+| Danh sách bên trái toàn tên "Bắt đầu" | Mỗi phiên lấy câu đầu tiên làm tên | Không sao. Phiên nào cũng đọc cùng một bộ điều khiển trung tâm |
 
 Thấy gì lạ khác: chụp màn hình, hỏi thẳng Claude "cái này là gì, có sao không?".
 
@@ -115,13 +117,13 @@ Không sao — nó sẽ đưa nội dung từng file. Mở file đó trên GitHu
 Hỏi Claude: *"làm sao để mình mở app lên xem?"* — Claude sẽ chỉ từng bước theo đúng cách bạn đang làm.
 
 **Muốn làm tiếp buổi hôm qua?**
-Mở phiên mới và gõ `Bắt đầu` là được — Claude đọc bộ não và biết đang tới đâu. Phiên cũ vẫn nằm ở danh sách bên trái nếu muốn xem lại.
+Mở phiên mới và gõ `Bắt đầu` là được — Claude đọc bộ điều khiển trung tâm và biết đang tới đâu. Phiên cũ vẫn nằm ở danh sách bên trái nếu muốn xem lại.
 
-**Muốn tự sửa bộ não?**
+**Muốn tự sửa bộ điều khiển trung tâm?**
 Được. Mở file trên GitHub → bút chì ✏️ → sửa → **Commit changes**. Lần sau Claude sẽ đọc bản mới.
 
-**Muốn xem bộ não điền xong trông thế nào?**
-Mở thư mục `examples/` — bộ não mẫu của một nhân vật hư cấu. Không cần sửa hay xóa thư mục này.
+**Muốn xem bộ điều khiển trung tâm điền xong trông thế nào?**
+Mở thư mục `examples/` — bộ điều khiển trung tâm mẫu của một nhân vật hư cấu. Không cần sửa hay xóa thư mục này.
 
 **Làm app bằng gì, chạy ở đâu?**
 Tùy bạn. Chạy ngay trên máy mình hay đưa lên mạng, dùng công cụ nào — bạn tự chọn, Claude sẽ giúp. Chưa biết chọn gì thì hỏi Claude: "cách nào đơn giản nhất cho mình?". Chỉ cần nhớ: đưa lên mạng thì kiểm tra xem dữ liệu có bị công khai không.
@@ -144,7 +146,7 @@ Nhỏ là đúng cỡ. Một app nhỏ chạy đúng, kể được AI đã sai 
 | `learnings.md` | Nhật ký điều Claude học được về bạn (có ngày). |
 | `ai-log.md` | AI giúp gì, sai gì, bạn sửa thế nào — chất liệu cho buổi demo cuối. |
 | `setup/` | Kịch bản phỏng vấn cho Claude. Bạn không cần mở. |
-| `examples/` | Bộ não mẫu đã điền sẵn. |
+| `examples/` | Bộ điều khiển trung tâm mẫu đã điền sẵn. |
 
 </details>
 

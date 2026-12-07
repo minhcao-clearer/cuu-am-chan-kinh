@@ -31,3 +31,14 @@ Chỉ mình tôi, dùng trên điện thoại (trình duyệt).
 - Nhập ghi chú rất dài (500 ký tự).
 - Bấm nút lưu 2 lần liên tiếp thật nhanh — có bị tạo 2 khoản trùng không?
 - Khoản chi ngày cuối tháng trước có bị tính nhầm sang tháng này không?
+
+## Đang làm tới đâu
+> Claude cập nhật mục này mỗi lần `kết phiên`.
+
+Kế hoạch hiện tại (tuần 2):
+- [x] Form thêm khoản chi: số tiền, nhóm, ghi chú, ngày
+- [x] Danh sách khoản chi trong tháng, mới nhất ở trên
+- [ ] Chặn số tiền âm, bằng 0 hoặc có chữ
+- [ ] Thử lại 4 case xấu ở trên, ghi kết quả vào ai-log.md
+
+Bước tiếp theo: chặn số tiền không hợp lệ ở form thêm khoản chi.

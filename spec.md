@@ -28,3 +28,11 @@ Giới hạn về thời gian, công cụ, dữ liệu, chi phí…
 Nhập sai, bỏ trống, dữ liệu lạ, mất mạng… — những gì có thể làm sản phẩm vỡ?
 -
 -
+
+## Đang làm tới đâu
+> Claude cập nhật mục này mỗi lần `kết phiên`.
+
+Kế hoạch hiện tại:
+- [ ]
+
+Bước tiếp theo:

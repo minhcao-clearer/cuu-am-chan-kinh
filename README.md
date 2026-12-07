@@ -40,14 +40,14 @@ GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho fi
 2. Dưới ô chat có nút **Repo** → bấm vào → gõ `my-ai-brain` → chọn nó.
 3. Kiểm tra: dưới ô chat giờ hiện **`my-ai-brain`** và **`main`**. Đúng vậy là được.
 
-✅ Xong khi: ô chat sẵn sàng, bên dưới có tên repo của bạn.
+✅ Xong khi: ô chat sẵn sàng, bên dưới có tên repo của bạn. Lần sau Claude Code tự nhớ repo này, không cần chọn lại.
 
 > Dùng app Claude trên máy tính cũng được: vào phần **Code**, chọn chạy trên **cloud**, không chọn thư mục trên máy (chọn thư mục trên máy sẽ phải cài thêm phần mềm).
 
 ### Bước 5 · Gõ "Bắt đầu" để Claude phỏng vấn và tự điền bộ não
 1. Gõ **`Bắt đầu`** → Enter.
 2. Claude hỏi 3 vòng, khoảng 15 phút. Trả lời tự nhiên như nói chuyện; câu nào chưa nghĩ ra cứ gõ "bỏ qua". Chưa có ý tưởng dự án cũng không sao — Claude sẽ gợi ý.
-3. Cuối buổi, Claude tóm tắt lại và hỏi ngày hôm nay. Đọc kỹ: sai chỗ nào thì bảo sửa. Đúng hết thì gõ ngày và chữ **Duyệt**.
+3. Cuối buổi, Claude tóm tắt lại và hỏi ngày hôm nay. **Đọc kỹ từng dòng**: sai chỗ nào thì bảo sửa. Đúng hết thì gõ ngày và chữ **Duyệt**.
 4. Chờ Claude báo đã ghi xong.
 
 ✅ Xong khi: mở repo `my-ai-brain` trên GitHub → bấm file `profile.md` → thấy thông tin của bạn trong đó. 🎉
@@ -68,6 +68,7 @@ Claude liệt kê điều mới học được, dự án đang tới đâu, chuy
 
 > ⚠️ **Quên `kết phiên` = Claude quên buổi hôm đó.** Mỗi lần mở mới, Claude chỉ biết những gì đã ghi vào bộ não.
 > Claude **chỉ ghi khi bạn duyệt**. Không duyệt thì không có gì thay đổi.
+> **Đọc trước khi gõ Duyệt.** Claude đôi khi ghi sai ý bạn (ví dụ ghi "bạn đã chọn X" trong khi bạn chưa chọn). Thấy sai thì bảo: "dòng này sai, sửa thành…". Đây cũng là luyện mắt QA với AI 😉
 
 ---
 
@@ -82,6 +83,10 @@ Claude Code là công cụ dân lập trình hay dùng, nên màn hình có vài
 | Khung chữ xanh/đỏ có dấu `+` `-` | Dòng được thêm (xanh) / bớt (đỏ) trong file | Đọc cho biết, không cần làm gì |
 | Hộp hỏi **Enable notifications** | Báo khi Claude làm xong | Bấm gì cũng được |
 | Hộp nói về **Autocompact** | Thông báo kỹ thuật | Bấm dấu **×** để đóng |
+| Menu nhỏ **Auto / Choose environment** giữa màn hình | Chọn nơi chạy, mặc định đã đúng | Kệ nó, cứ gõ vào ô chat |
+| Nút **Create PR** ở cột bên phải | Tính năng cho dân lập trình | **Đừng bấm.** Claude tự lưu lên `main` khi bạn duyệt |
+| Dòng "Hook re-prompted Claude" | Claude tự lưu nháp để không mất việc | Không cần làm gì |
+| Danh sách bên trái toàn tên "Bắt đầu" | Mỗi phiên lấy câu đầu tiên làm tên | Không sao. Muốn dễ tìm thì bấm `···` → đổi tên |
 
 Thấy gì lạ khác: chụp màn hình, hỏi thẳng Claude "cái này là gì, có sao không?".
 

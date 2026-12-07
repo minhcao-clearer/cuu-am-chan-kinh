@@ -25,10 +25,17 @@ Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ n�
 
 ### Bước 1 · Tạo repo của riêng bạn
 1. Bấm nút xanh **Use this template** → **Create a new repository**.
-2. **Owner:** chọn tài khoản GitHub của chính bạn.
+2. **Owner:** bấm **Choose an owner** → chọn tài khoản GitHub của chính bạn.
 3. **Repository name:** đặt tùy ý, ví dụ `my-ai-brain` hoặc tên dự án của bạn.
-4. **Visibility: bắt buộc chọn Private.** Repo này sẽ chứa thông tin về bạn.
+4. ⚠️ **Visibility: mặc định đang là Public — bắt buộc đổi sang Private.** Repo này sẽ chứa thông tin về bạn.
 5. Bấm **Create repository**.
+
+### Bước 1.5 · Cho Claude quyền đọc repo của bạn
+Claude chỉ thấy được repo private nếu bạn cài **Claude GitHub App** cho repo đó. Bỏ qua bước này thì lúc nối vào Project sẽ không tìm thấy repo.
+1. Mở <https://github.com/apps/claude/installations/select_target>
+2. Chọn **tài khoản cá nhân** của bạn.
+3. Chọn **Only select repositories** → chọn repo bạn vừa tạo → **Install** (hoặc **Save** nếu đã cài trước đó).
+4. Nếu Claude hỏi, vào claude.ai → **Settings → Customize → Connectors**, tìm **GitHub Integration** và bấm **Connect**.
 
 ### Bước 2 · Để Claude phỏng vấn bạn
 1. Mở [claude.ai](https://claude.ai), tạo một chat mới.
@@ -38,10 +45,11 @@ Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ n�
 5. Trên GitHub, mở từng file trong repo của bạn → bấm biểu tượng bút chì ✏️ → dán nội dung mới → **Commit changes**.
 
 ### Bước 3 · Tạo Claude Project nối với repo
-1. Trên claude.ai, tạo một **Project** mới, đặt tên theo dự án của bạn.
-2. Trong phần knowledge của Project, thêm repo GitHub của bạn (kết nối GitHub nếu được hỏi, và cấp quyền cho đúng repo này).
-3. Mở `prompts/02-project-instructions.md`, copy phần prompt, dán vào **Project instructions**.
-4. Mở một chat trong Project và hỏi thử: *"Bạn biết gì về tôi và dự án của tôi?"*. Nếu Claude trả lời đúng là bộ não đã chạy.
+1. Trên claude.ai, vào **Projects** → **New project**, đặt tên theo dự án của bạn.
+2. Ở mục **Context**, bấm dấu **+** → **Add repository** → tìm và chọn repo của bạn. (Không thấy repo? Quay lại Bước 1.5.)
+3. Bấm **Create project**.
+4. Vào **Project settings** (biểu tượng bánh răng) → **Memory** → ô **Project instructions**: dán phần prompt trong `prompts/02-project-instructions.md` → **Save changes**.
+5. Mở một chat trong Project và hỏi thử: *"Bạn có đọc được repo bộ não của tôi không? Bạn biết gì về tôi và dự án của tôi?"*. Nếu Claude liệt kê được các file và trả lời đúng là bộ não đã chạy.
 
 ---
 

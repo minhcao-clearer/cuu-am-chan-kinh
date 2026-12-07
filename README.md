@@ -6,7 +6,7 @@ Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ n�
 
 **Cần có:** tài khoản Claude của team · khoảng 30 phút · không cần biết code, không cần cài gì.
 
-**Vướng ở đâu?** Cứ tự đọc, tự thử trước — mở [claude.ai](https://claude.ai), chụp màn hình và hỏi: *"mình đang ở bước này, giải thích giúp mình"*. Vẫn chưa được thì nhắn anh Minh, anh hỗ trợ.
+**Vướng ở đâu? Hỏi Claude.** Mở [claude.ai](https://claude.ai), chụp màn hình và hỏi: *"mình đang ở bước này, giải thích giúp mình"*. Tập thói quen hỏi Claude trước — đó cũng là kỹ năng chính của sân chơi này.
 
 ---
 
@@ -54,10 +54,6 @@ GitHub là nơi cất bộ não của bạn (giống Google Drive, nhưng cho fi
 
 ✅ Xong khi: mở repo `my-ai-brain` trên GitHub → bấm file `profile.md` → thấy thông tin của bạn trong đó. 🎉
 
-### Tùy chọn · Mời anh Minh vào xem để hỗ trợ
-Trong repo của bạn → **Settings** → **Collaborators** → **Add people** → gõ `minhcao-clearer` → mời.
-Không bắt buộc — bộ não có thông tin cá nhân, bạn tự quyết. Không mời thì vẫn có thể share màn hình trong buổi tư vấn.
-
 ---
 
 ## Dùng hằng ngày — chỉ cần nhớ 2 câu
@@ -99,7 +95,7 @@ Thấy gì lạ khác: chụp màn hình, hỏi thẳng Claude "cái này là g�
 1. Repo của bạn **luôn để Private**.
 2. **Không bao giờ** đưa vào: mật khẩu, API key, token, số tài khoản, số giấy tờ, địa chỉ nhà, thông tin sức khỏe.
 3. **Không đưa dữ liệu khách hàng hay tài liệu nội bộ của Clearer** vào repo hay vào chat dự án cá nhân.
-4. Lỡ đưa mật khẩu lên? Xóa file là **chưa đủ** vì GitHub giữ lịch sử — **đổi mật khẩu / thu hồi key ngay**, rồi báo anh Minh.
+4. Lỡ đưa mật khẩu lên? Xóa file là **chưa đủ** vì GitHub giữ lịch sử — **đổi mật khẩu / thu hồi key ngay**.
 
 ---
 
@@ -113,6 +109,9 @@ Kiểm tra dưới ô chat đã chọn đúng repo chưa. Nếu đúng rồi, g�
 
 **Claude bảo không ghi được vào repo?**
 Không sao — nó sẽ đưa nội dung từng file. Mở file đó trên GitHub → bấm bút chì ✏️ → xóa nội dung cũ, dán nội dung mới → bấm **Commit changes**.
+
+**Làm xong rồi, mở app lên xem thế nào?**
+Hỏi Claude: *"làm sao để mình mở app lên xem?"* — Claude sẽ chỉ từng bước theo đúng cách bạn đang làm.
 
 **Muốn làm tiếp buổi hôm qua?**
 Mở phiên mới và gõ `Bắt đầu` là được — Claude đọc bộ não và biết đang tới đâu. Phiên cũ vẫn nằm ở danh sách bên trái nếu muốn xem lại.
@@ -148,4 +147,4 @@ Nhỏ là đúng cỡ. Một app nhỏ chạy đúng, kể được AI đã sai 
 
 </details>
 
-Có vướng ở đâu: tự hỏi Claude trước, chưa được thì nhắn anh Minh hoặc mang lên buổi tư vấn hằng tuần. Chúc luyện công vui 🥋
+Có vướng ở đâu: hỏi Claude. Chúc luyện công vui 🥋

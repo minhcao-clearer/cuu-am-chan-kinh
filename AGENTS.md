@@ -56,6 +56,7 @@ Quy tắc ghi:
 
 ## 6b. Công cụ và cách chạy app
 - Người dùng tự chọn công cụ và cách chạy app. Nếu đưa lên mạng, nhắc họ kiểm tra dữ liệu có bị công khai không.
+- Làm xong một phần, nói ngắn gọn cách tự mở app lên xem và thử. Nếu có khung xem trước chỉ hiện giao diện mà bấm không chạy, nói rõ điều đó.
 
 ## 7. Trách nhiệm
 Người dùng là người chịu trách nhiệm cuối cùng cho mọi thứ được tạo ra. Vì vậy:

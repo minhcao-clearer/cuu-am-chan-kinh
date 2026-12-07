@@ -6,6 +6,8 @@ Bí kíp khởi động cho dự án AI cá nhân của team QA: một **bộ n�
 
 **Cần có:** tài khoản Claude của team · khoảng 30 phút · không cần biết code, không cần cài gì.
 
+**Vướng ở đâu?** Cứ tự đọc, tự thử trước — mở [claude.ai](https://claude.ai), chụp màn hình và hỏi: *"mình đang ở bước này, giải thích giúp mình"*. Vẫn chưa được thì nhắn anh Minh, anh hỗ trợ.
+
 ---
 
 ## Setup — 5 bước, mỗi bước vài cú bấm
@@ -146,4 +148,4 @@ Nhỏ là đúng cỡ. Một app nhỏ chạy đúng, kể được AI đã sai 
 
 </details>
 
-Có vướng ở đâu, chụp màn hình mang lên buổi tư vấn hằng tuần. Chúc luyện công vui 🥋
+Có vướng ở đâu: tự hỏi Claude trước, chưa được thì nhắn anh Minh hoặc mang lên buổi tư vấn hằng tuần. Chúc luyện công vui 🥋
